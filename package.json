@@ -1,0 +1,23 @@
+{
+  "name": "devnote",
+  "version": "1.0.0",
+  "description": "A lightweight CLI tool to save and retrieve developer notes & code snippets from your terminal.",
+  "main": "index.js",
+  "bin": {
+    "devnote": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "cli",
+    "notes",
+    "developer-tools",
+    "terminal",
+    "snippets",
+    "productivity"
+  ],
+  "author": "Garvit",
+  "license": "MIT",
+  "dependencies": {}
+}
